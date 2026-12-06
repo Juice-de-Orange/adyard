@@ -1,5 +1,8 @@
 # Adyard
 
+> **Paused.** I'm not developing or supporting this project right now. The repository is
+> archived and read-only: no new issues, pull requests or discussions. I may pick it up again later.
+
 **Self-hosted banner ads: upload an image or video, get it web-optimised, embed
 it anywhere with one line, and count impressions and clicks without storing a
 single IP address.**
